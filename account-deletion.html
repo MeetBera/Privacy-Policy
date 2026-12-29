@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Deletion Instructions — Bonsei</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.68;
+      color: #2b1f11;
+      background: #f8f0e6;
+      margin: 0;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px 36px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(74, 55, 32, 0.08);
+    }
+    h1 { margin-top: 0; color: #1e3a8a; font-size: 1.85rem; }
+    h2 { margin-top: 28px; color: #4a3720; font-size: 1.18rem; border-bottom: 1px solid #f0e6d8; padding-bottom: 6px; }
+    ol, ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .meta { color: #7c603a; font-size: 0.94rem; margin-bottom: 22px; }
+    .callout { background: #fef2f2; border-left: 4px solid #b91c1c; padding: 12px 16px; border-radius: 6px; margin: 16px 0; }
+    .todo { background: #fef3c7; color: #92400e; padding: 1px 6px; border-radius: 4px; font-size: 0.9em; font-weight: 600; }
+    .links { margin-top: 32px; padding-top: 18px; border-top: 1px solid #eadcc9; font-size: 0.94rem; }
+    a { color: #1e3a8a; }
+    code { background: #f4eee5; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Delete Your Bonsei Account &amp; Data</h1>
+    <p class="meta">
+      <strong>App:</strong> Bonsei (<code>com.focustree.android</code> / <code>com.focustree.ios</code>) &nbsp;|&nbsp;
+      <strong>Version:</strong> 1.2 &nbsp;|&nbsp;
+      <strong>Effective Date:</strong> December 29, 2026<br />
+      <strong>Operator:</strong> Meet Bera, independent developer operating Bonsei<br />
+      <strong>Canonical URL:</strong> <span class="todo">[TODO: INSERT HOSTED ACCOUNT DELETION URL]</span>
+    </p>
+
+    <p>You can request deletion of your Bonsei account and associated personal data either directly inside the app or by emailing our support team if you no longer have access to the app.</p>
+
+    <h2>Option 1: Delete Directly Inside Bonsei</h2>
+    <ol>
+      <li>Open <strong>Bonsei</strong> and sign in to the account you want to delete.</li>
+      <li>Open the navigation menu and tap <strong>Settings</strong>.</li>
+      <li>Scroll to the account actions section and tap <strong>Delete Account &amp; Data</strong>.</li>
+      <li>Complete identity re-verification (enter your password, or re-authenticate with Google for Google-only accounts), type the requested confirmation phrase, and confirm deletion.</li>
+    </ol>
+
+    <h2>Option 2: Request Deletion via Email (Without the App)</h2>
+    <ol>
+      <li>Send an email to <a href="mailto:bonseisupport@gmail.com">bonseisupport@gmail.com</a> from the email address registered to your Bonsei account.</li>
+      <li>Use the subject line: <strong>Account Deletion Request — Bonsei</strong>.</li>
+      <li>Include your registered email address and display name (do <strong>not</strong> send your password).</li>
+      <li>We will verify ownership, initiate deletion, and confirm completion (target acknowledgement within 48 hours; processed within 30 days).</li>
+    </ol>
+
+    <h2>What Happens When You Delete Your Account</h2>
+    <ul>
+      <li><strong>Immediate Deactivation:</strong> Your account is immediately deactivated and active login sessions are revoked.</li>
+      <li><strong>7-Day Recovery Grace Period:</strong> Your account is held in deactivated recovery status for <strong>7 days</strong>. If you sign back in during those 7 days, your account is restored. <em>Data is not permanently purged on the day you submit the deletion request.</em></li>
+      <li><strong>Permanent Deletion After 7 Days:</strong> An automated hourly process permanently deletes your account profile, focus session logs, reward history, and account-linked event records, and removes your identifier from other users' social lists (friends, requests, and blocked-user entries).</li>
+      <li><strong>Google Sign-In Revocation:</strong> On <strong>mobile</strong> deletion, Bonsei requests revocation of its Google Sign-In access grant. On <strong>web</strong> deletion, automated revocation is not currently performed — please remove Bonsei manually from your Google Account permissions page if you signed in on web.</li>
+    </ul>
+
+    <h2>Data Retained or Not Automatically Removed</h2>
+    <ul>
+      <li><strong>Anonymized Financial &amp; Order Records:</strong> To comply with tax, accounting, payment-audit, and fraud-prevention obligations, past order, payment, and pass records are reassigned to a one-way anonymized placeholder identifier, with payment tokens, signatures, and raw gateway payloads stripped and any active pass records marked cancelled. These anonymized records are retained for <strong>8 years</strong> under applicable tax and accounting law.</li>
+      <li><strong>Residual Records Not Removed Automatically:</strong> Payment gateway webhook records, any references inside user-report entries on other accounts, device-only event records not linked to an account identifier, and short-lived security or verification records (which expire automatically after a short window) are not removed by the automated account-deletion process. To request manual review or removal of any such residual record, email <a href="mailto:bonseisupport@gmail.com">bonseisupport@gmail.com</a>.</li>
+      <li><strong>Server Logs &amp; Cloud Backups:</strong> Production server access logs (containing full IP addresses and user-agent strings) are retained for <strong>up to 7 days</strong>. <strong>No automated cloud backups are currently enabled</strong> for our database (automated backups would apply only if enabled in the future).</li>
+      <li><strong>Local Device Data &amp; Gallery Share Cards:</strong> Signing out or deleting your account does <strong>not</strong> automatically erase locally stored data on your device or browser (such as cached focus history, achievements, goals, Pomodoro preferences, App Blocker settings, theme/language/graphics preferences, your local device identifier, or avatar and world focus counters) or session share card PNGs saved permanently in your device's <code>Pictures/Bonsei</code> gallery folder. To remove these, uninstall the app or clear app storage (or clear browser site data on web), and delete saved images from your Photos or Gallery app.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>About Payments &amp; Subscriptions:</strong> Current Bonsei purchases are <strong>one-time payments processed through Razorpay</strong> (they do <strong>not</strong> auto-renew or charge you again). If a future release offers recurring subscriptions billed through Google Play or the Apple App Store, deleting your Bonsei account or app will <strong>not</strong> automatically cancel those store-managed subscriptions — cancel them directly inside your Google Play or App Store subscription settings.
+    </div>
+
+    <div class="links">
+      Related Documents: <a href="./">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html">Terms &amp; Regulations</a><br />
+      <a href="https://meetbera.github.io/Privacy-Policy/">https://meetbera.github.io/Privacy-Policy/</a> &nbsp;|&nbsp; <span class="todo">[TODO: INSERT HOSTED TERMS URL]</span>
+    </div>
+  </main>
+</body>
+</html>
